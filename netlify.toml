@@ -1,0 +1,11 @@
+# Plain static site: no framework, no package manager, no build step.
+[build]
+  publish = "website"
+  command = ""
+
+# The homepage file is "Index.html" (capital I). Netlify only serves a
+# lowercase "index.html" at "/", so rewrite the root to it.
+[[redirects]]
+  from = "/"
+  to = "/Index.html"
+  status = 200
