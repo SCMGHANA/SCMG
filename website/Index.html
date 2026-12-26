@@ -71,7 +71,7 @@ footer{background:#101f34;color:#d5deea;padding:48px 0 22px}.footergrid{display:
 <div class="contact-item"><small>Email</small><a href="mailto:info@scmghana.com">info@scmghana.com</a><br><a href="mailto:supremecreditmanagementghana@gmail.com">supremecreditmanagementghana@gmail.com</a></div>
 <div class="contact-item"><small>Website / Social</small><a href="https://www.scmghana.com">www.scmghana.com</a><br>Facebook: Supreme Credit Management Ghana</div>
 </div>
-<div class="formcard"><h3>Send an enquiry</h3><form id="contactForm"><div class="formgrid">
+<div class="formcard"><h3>Send an enquiry</h3><form id="contactForm" action="https://formspree.io/f/mrpkrokd" method="POST"><div class="formgrid">
 <div class="field"><label for="name">Full name *</label><input id="name" name="name" required></div>
 <div class="field"><label for="company">Company / organisation</label><input id="company" name="company"></div>
 <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" required></div>
@@ -84,7 +84,6 @@ footer{background:#101f34;color:#d5deea;padding:48px 0 22px}.footergrid{display:
 <footer><div class="container"><div class="footergrid"><div class="footerbrand"><img src="scmg-logo.jpeg" alt="SCMG logo"><p>Supreme Credit Management Ghana Limited provides debt collection, credit control, revenue collection and debtor tracing services. Your Debt. Our Concern.</p></div><div class="footercol"><h4>QUICK LINKS</h4><a href="#about">About SCMG</a><a href="#services">Our Services</a><a href="#process">Our Process</a><a href="#industries">Industries</a><a href="#contact">Contact Us</a></div><div class="footercol"><h4>GET IN TOUCH</h4><a href="tel:+233302906067">+233 (0)302 906067</a><a href="mailto:info@scmghana.com">info@scmghana.com</a><a href="https://www.scmghana.com">www.scmghana.com</a><a>Achimota, Accra, Ghana</a></div></div><div class="copyright"><span>© <span id="year"></span> Supreme Credit Management Ghana Limited. All rights reserved.</span><span>Integrity · Accountability · Professionalism</span></div></div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this);const subject=encodeURIComponent('Website enquiry — '+d.get('service'));const body=encodeURIComponent('Name: '+d.get('name')+'\\nCompany: '+d.get('company')+'\\nEmail: '+d.get('email')+'\\nPhone: '+d.get('phone')+'\\nService: '+d.get('service')+'\\n\\nEnquiry:\\n'+d.get('message'));window.location.href='mailto:info@scmghana.com?subject='+subject+'&body='+body;});
 document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav').classList.remove('open')));
 </script>
 </body></html>
